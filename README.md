@@ -19,6 +19,7 @@ LED intensidade 3 = indicar que a intensidade é alta
 if botao == 1:
 	iniciar ciclo
 
+
 if p1 < 265:
   ligar 1 LED de intensidade
 if p1 > 266 e p1 < 700:
@@ -33,6 +34,8 @@ if p2 > 401 e < 700:
 if p2 > 701:
 	ligar 3 LEDs de intensidade
 
+
+
 if ciclo == parado:
 	ligar LED vermelho
 	desligar LED amarelo
@@ -41,7 +44,6 @@ if ciclo == em andamento:
 	ligar LED amarelo
 	desligar LED verde
 	desligar LED vermelho
-
 if ciclo == finalizado:
 	ligar LED verde
 	desligar LED amarelo
