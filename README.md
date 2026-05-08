@@ -15,7 +15,7 @@ LED intensidade 3 = indicar que a intensidade é alta
 3. Quando o botão foi pressionado, um novo ciclo deve começar, sendo seu tempo definido de acordo com o potenciômetro 1 (exemplo: potenciômetro definido como 1023, o tempo é 10 segundos), e sua intensidade definida conforme o potenciômetro 2 (exemplo: potenciômetro definido como 1023, a intensidade é alta). Enquanto o processo estiver em execução, o LED amarelo deve estar aceso e o restante dos LEDS apagados, se o ciclo finalizar, deve acender o LED verde e apagar os demais, e enquanto o sistema estiver parado, deve-se ligar o LED vermelho e desligar os demais. Também, os LEDs de intensidade devem ser definidos da seguinte forma: intensidade baixa: se o potenciômetro for menor que 400, acende 1 LED,  intensidade média: se o potenciômetro for maior que 401 e menor que 700, acendem 2 LEDs, intensidade alta: se o potenciômetro for maior que 701, ascendem 3 LEDs.
 
 
-'''bash
+```bash
 if botao == 1:
 	iniciar ciclo
 
@@ -48,7 +48,7 @@ if ciclo == finalizado:
 	ligar LED verde
 	desligar LED amarelo
 	desligar LED vermelho
-'''
+```
 
 https://www.tinkercad.com/things/9DVwchl33Nz-exquisite-bruticus?sharecode=IXvRiKDEFYREGCO_PBGAf59o4c53E0vjabMsa0fqlRU
 <img width="856" height="582" alt="Captura de tela 2026-05-07 211811" src="https://github.com/user-attachments/assets/9c9e84a9-751d-4995-960b-9a61404774a5" />
